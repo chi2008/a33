@@ -1,59 +1,155 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-/* General page styling */
-body {
-  @apply bg-gray-100 text-gray-800 font-sans;
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Container */
-.app-container {
-  @apply max-w-5xl mx-auto p-6;
+/* Center layout */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 30px;
+}
+
+/* Main container */
+#root {
+  max-width: 1100px;
+  width: 100%;
+  padding: 2rem;
+  text-align: center;
 }
 
 /* Inputs */
 input {
-  @apply border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400;
+  border-radius: 6px;
+  border: 1px solid #555;
+  padding: 0.5em;
+  margin: 5px;
+  font-size: 1em;
+  background-color: #1a1a1a;
+  color: white;
 }
 
 /* Button */
 button {
-  @apply bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded transition;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  background-color: #1a1a1a;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
 }
 
-/* Equation display */
+button:hover {
+  border-color: #646cff;
+}
+
+/* Equation */
 .equation {
-  @apply text-xl font-semibold text-center mb-4;
+  font-size: 1.5em;
+  margin: 15px 0;
 }
 
-/* Table styling */
+/* Layout for table + graph */
+.flex-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Table */
 table {
-  @apply w-full border-collapse bg-white shadow-md rounded overflow-hidden;
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 400px;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #333;
 }
 
 th {
-  @apply bg-gray-200 text-left px-3 py-2 border-b;
-}
-
-td {
-  @apply px-3 py-2 border-b;
+  background-color: #2a2a2a;
 }
 
 tr:hover {
-  @apply bg-gray-100;
+  background-color: #333;
 }
 
+/* Graph */
+canvas {
+  border: 1px solid #555;
+  background-color: white;
+  border-radius: 8px;
+}
+
+/* History table */
+.history-table {
+  margin-top: 20px;
+}
+
+/* Cards */
+.card {
+  background: #1a1a1a;
+  padding: 1.5em;
+  border-radius: 10px;
+}
 /* Result box */
 .result-box {
-  @apply border rounded p-4 bg-white shadow;
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  width: 320px;
+  color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
 }
 
-/* Flex layout */
-.flex-row {
-  @apply flex flex-wrap gap-4;
+/* Rows layout */
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 6px 0;
 }
 
-/* Graph canvas */
-canvas {
-  @apply border border-gray-400 bg-white rounded shadow;
+/* For p, q, discriminant (2 columns) */
+.row span:first-child {
+  text-align: left;
+}
+
+.row span:last-child {
+  text-align: right;
+}
+
+/* Header row */
+.row.header {
+  font-weight: bold;
+  border-bottom: 1px solid #444;
+  margin-top: 10px;
+  padding-bottom: 5px;
+}
+
+/* Divider */
+hr {
+  border: 0;
+  border-top: 1px solid #444;
+  margin: 10px 0;
 }
