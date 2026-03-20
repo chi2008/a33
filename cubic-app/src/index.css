@@ -1,3 +1,59 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+/* General page styling */
+body {
+  @apply bg-gray-100 text-gray-800 font-sans;
+}
+
+/* Container */
+.app-container {
+  @apply max-w-5xl mx-auto p-6;
+}
+
+/* Inputs */
+input {
+  @apply border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400;
+}
+
+/* Button */
+button {
+  @apply bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded transition;
+}
+
+/* Equation display */
+.equation {
+  @apply text-xl font-semibold text-center mb-4;
+}
+
+/* Table styling */
+table {
+  @apply w-full border-collapse bg-white shadow-md rounded overflow-hidden;
+}
+
+th {
+  @apply bg-gray-200 text-left px-3 py-2 border-b;
+}
+
+td {
+  @apply px-3 py-2 border-b;
+}
+
+tr:hover {
+  @apply bg-gray-100;
+}
+
+/* Result box */
+.result-box {
+  @apply border rounded p-4 bg-white shadow;
+}
+
+/* Flex layout */
+.flex-row {
+  @apply flex flex-wrap gap-4;
+}
+
+/* Graph canvas */
+canvas {
+  @apply border border-gray-400 bg-white rounded shadow;
+}

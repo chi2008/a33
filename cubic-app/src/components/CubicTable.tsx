@@ -1,4 +1,4 @@
-import { p,q,discriminant,y } from "./util/cubic.ts";
+import { p,q,discriminant,y } from "../utils/cubic";
 
 export default function CubicTable({a,b,c,d,roots}:{a:number,b:number,c:number,d:number,roots:number[]}) {
   return (
