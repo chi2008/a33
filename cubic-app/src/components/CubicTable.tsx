@@ -7,7 +7,6 @@ type Props = {
   d: number;
   roots: number[];
 };
-
 export default function CubicTable({ a, b, c, d, roots }: Props) {
   return (
     <div className="result-box">
