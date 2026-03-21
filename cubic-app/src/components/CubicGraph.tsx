@@ -43,5 +43,5 @@ export default function CubicGraph({a,b,c,d,roots}:{a:number,b:number,c:number,d
 
   }, [a,b,c,d,roots]);
 
-  return <canvas ref={canvasRef} width={400} height={300} className="border"/>;
+  return <canvas ref={canvasRef} width={800} height={800} className="border"/>;
 }
