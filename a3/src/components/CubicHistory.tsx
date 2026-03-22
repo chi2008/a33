@@ -1,23 +1,35 @@
 type Props = {
-  history: {a:number,b:number,c:number,d:number}[];
-  onSelect: (item:any) => void;
+  history: { a: number; b: number; c: number; d: number }[];
+  onSelect: (item: { a: number; b: number; c: number; d: number }) => void;
 };
 
-export default function CubicHistory({history,onSelect}:Props){
+export default function CubicHistory(props: Props) {
   return (
-    <table className="border mt-4 w-full">
+    <table className="history-table">
       <thead>
-        <tr><th>a</th><th>b</th><th>c</th><th>d</th></tr>
+        <tr>
+          <th>a</th>
+          <th>b</th>
+          <th>c</th>
+          <th>d</th>
+        </tr>
       </thead>
+
       <tbody>
-        {history.map((h,i)=>(
-          <tr key={i} onClick={()=>onSelect(h)} className="cursor-pointer hover:bg-gray-200">
-            <td>{h.a}</td>
-            <td>{h.b}</td>
-            <td>{h.c}</td>
-            <td>{h.d}</td>
-          </tr>
-        ))}
+        {props.history.map((item, index) => {
+          return (
+            <tr
+              key={index}
+              onClick={() => props.onSelect(item)}
+              className="history-row"
+            >
+              <td>{item.a}</td>
+              <td>{item.b}</td>
+              <td>{item.c}</td>
+              <td>{item.d}</td>
+            </tr>
+          );
+        })}
       </tbody>
     </table>
   );

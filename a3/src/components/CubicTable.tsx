@@ -11,7 +11,6 @@ export default function CubicTable({ a, b, c, d, roots }: Props) {
   return (
     <div className="result-box">
       
-
       <div className="row">
         <span>p</span>
         <span>{p(a, b, c)}</span>

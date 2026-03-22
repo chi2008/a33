@@ -11,7 +11,6 @@ export default function CubicGraph({a,b,c,d,roots}:{a:number,b:number,c:number,d
     const scaleX = 20;
     const scaleY = 20;
 
-    // axes
     ctx.beginPath();
     ctx.moveTo(0, canvas.height/2);
     ctx.lineTo(canvas.width, canvas.height/2);
