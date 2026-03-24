@@ -1,4 +1,4 @@
-import { p, q, discriminant, y } from "../utils/cubic";
+import { p, q, discriminant, y } from "../sovle/SolveCubic";
 
 type Props = {
   a: number;

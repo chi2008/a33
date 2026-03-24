@@ -4,7 +4,7 @@ import CubicEquation from "./components/CubicEquation";
 import CubicTable from "./components/CubicTable";
 import CubicGraph from "./components/CubicGraph";
 import CubicHistory from "./components/CubicHistory";
-import { solveCubic } from "./utils/cubic";
+import { solveCubic } from "./sovle/SolveCubic";
 
 export default function App() {
   const [coeffs, setCoeffs] = useState({a:1, b:0, c:0, d:0});

@@ -18,7 +18,6 @@ export default function CubicGraph({a,b,c,d,roots}:{a:number,b:number,c:number,d
     ctx.lineTo(canvas.width/2,canvas.height);
     ctx.stroke();
 
-    // curve
     ctx.beginPath();
     for (let px=-canvas.width/2; px<canvas.width/2; px+=0.5){
       const x = px/scaleX;
@@ -32,7 +31,6 @@ export default function CubicGraph({a,b,c,d,roots}:{a:number,b:number,c:number,d
     }
     ctx.stroke();
 
-    // roots
     ctx.fillStyle = "blue";
     roots.forEach(r=>{
       ctx.beginPath();
